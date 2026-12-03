@@ -7,9 +7,8 @@
     "title": "营销号全平台数据看板",
     "kicker": "DASHBOARD",
     "subtitle": "选择产品查看详情",
-    "totalLabel": "累计总播放量 · 历史总计",
-    "totalText": "16,850.9 万",
-    "totalBreakdown": "定喷 12,134.6 万 + 散粉 4,716.3 万",
+    "totalLabel": "累计总曝光 · 历史总计",
+    "totalText": "1亿6850.9万",
     "footer": "数据来源：各平台创作者中心 · 每月更新 · 最近更新 2026-12-01"
   },
   "platformColors": {
@@ -909,7 +908,7 @@
       },
       "totalCard": {
         "label": "累计总播放量（历史总计）",
-        "value": "4,716.3万",
+        "value": "4,716.3 万",
         "note": "2026 年 7 月起统计 · 含 11月整月累计",
         "stats": [
           {

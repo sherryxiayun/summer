@@ -107,7 +107,10 @@ function renderHome(data) {
             .map(
               (product) => `
                 <a class="product-card ${product.theme}" href="${product.path}" data-route="${product.id}">
-                  <span class="pc-name">${product.name}</span>
+                  <span class="pc-info">
+                    <span class="pc-name">${product.name}</span>
+                    <span class="pc-total">累计总曝光 ${product.totalCard.value}</span>
+                  </span>
                   <span class="pc-arrow" aria-hidden="true">${arrowIcon()}</span>
                 </a>
               `
@@ -118,9 +121,8 @@ function renderHome(data) {
         <section class="overview-card" aria-label="${home.totalLabel}">
           <div class="ov-label">${home.totalLabel}</div>
           <div class="ov-total">
-            <span>${home.totalText.replace(" 万", "")}</span><em>万</em>
+            <span>${home.totalText}</span>
           </div>
-          <div class="ovt-label">${home.totalBreakdown}</div>
         </section>
 
         <footer class="home-footer">${home.footer}</footer>
@@ -197,7 +199,6 @@ function renderProduct(product, data) {
           </dl>
         </section>
 
-        <footer class="detail-footer">数据来源：${data.sourceLabel}</footer>
       </section>
     </main>
   `;
